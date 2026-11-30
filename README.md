@@ -48,58 +48,52 @@ If a module runs long, let it spill into the next week and cut project days from
 - [X] **12** · Wed 18 Nov · Videos + reading →
 - [X] **13** · Thu 19 Nov · Finish videos →
 - [X] **14** · Fri 20 Nov · Graded quiz →
-- [ ] **15** · Sat 21 Nov · Programming assignment + labs (long) →
+- [X] **15** · Sat 21 Nov · Programming assignment + labs (long) →
 
-## Week 3 · Module 3: Information Retrieval with Vector Databases
-
-- [ ] **16** · Sun 22 Nov · Preview Module 3 + one writing idea →
-- [X] **17** · Mon 23 Nov · Videos →
-- [X] **18** · Tue 24 Nov · Videos →
-- [ ] **19** · Wed 25 Nov · Videos + reading →
-- [ ] **20** · Thu 26 Nov · Finish videos →
-- [ ] **21** · Fri 27 Nov · Graded quiz →
-- [ ] **22** · Sat 28 Nov · Programming assignment + labs (long) →
-
-## Week 4 · Module 4: LLMs and Text Generation
-
-- [ ] **23** · Sun 29 Nov · Preview Module 4 + one writing idea →
-- [ ] **24** · Mon 30 Nov · Videos →
+## Re-plan (27 Nov)
+ 
+Module 2 took two weeks, and that's fine: the pace is what makes it stick. New plan: **finish the course properly, write the eval set over the holidays, and do the Gamarello build in January.**
+ 
+## Module 2 spill-over
+ 
+- [X] **16 to 20** · Sun 22 to Thu 26 Nov · Finished Module 2 →
+## Module 3 · Information Retrieval with Vector Databases (about 10 days)
+ 
+- [X] **21** · Fri 27 Nov · Videos →
+- [X] **22** · Sat 28 Nov · Videos + notes (long) →
+- [ ] **23** · Sun 29 Nov · Module 2 open questions: go over them with Claude →
+- [X] **24** · Mon 30 Nov · Videos →
 - [ ] **25** · Tue 1 Dec · Videos →
-- [ ] **26** · Wed 2 Dec · Videos →
-- [ ] **27** · Thu 3 Dec · Finish videos + reading →
+- [ ] **26** · Wed 2 Dec · Videos + notes →
+- [ ] **27** · Thu 3 Dec · Finish videos →
 - [ ] **28** · Fri 4 Dec · Graded quiz →
 - [ ] **29** · Sat 5 Dec · Programming assignment + labs (long) →
-
-## Week 5 · Module 5: RAG Systems in Production
-
-- [ ] **30** · Sun 6 Dec · Preview Module 5 + one writing idea →
+- [ ] **30** · Sun 6 Dec · Module 3 open questions · retake the Module 1 practice quiz (spaced review) →
+## Module 4 · LLMs and Text Generation (about 7 days, probably quicker for you)
+ 
 - [ ] **31** · Mon 7 Dec · Videos →
 - [ ] **32** · Tue 8 Dec · Videos →
-- [ ] **33** · Wed 9 Dec · Videos + readings →
-- [ ] **34** · Thu 10 Dec · Finish videos + readings →
+- [ ] **33** · Wed 9 Dec · Videos + notes →
+- [ ] **34** · Thu 10 Dec · Finish videos →
 - [ ] **35** · Fri 11 Dec · Graded quiz →
-- [ ] **36** · Sat 12 Dec · Programming assignment + lab (long). Course done! →
-
-## Weeks 6 and 7 · My own RAG over the Gamarello docs
-
-Use an approved or local model for internal docs.
-
-- [ ] **37** · Sun 13 Dec · Choose about 20 doc pages to use →
-- [ ] **38** · Mon 14 Dec · Write 10 real user questions + their correct answers →
-- [ ] **39** · Tue 15 Dec · Write 10 to 20 more →
-- [ ] **40** · Wed 16 Dec · Copy the course lab code here and point it at the docs →
-- [ ] **41** · Thu 17 Dec · Chunk and index the docs →
-- [ ] **42** · Fri 18 Dec · Run all the questions and write down the score →
-- [ ] **43** · Sat 19 Dec · Fix the worst failures (long) →
-- [ ] **44** · Sun 20 Dec · Note what's still failing →
-- [ ] **45** · Mon 21 Dec · Try one improvement (reranking or hybrid search), re-score →
-- [ ] **46** · Tue 22 Dec · Keep the best version →
-- [ ] **47** · Wed 23 Dec · Screenshots or a 2-minute demo for the team →
-
-## Holidays · 10 minutes a day (a phone is enough)
-
-- [ ] **48** · Thu 24 Dec · Outline the write-up →
-- [ ] **49** · Fri 25 Dec · One line in the log →
-- [ ] **50** · Sat 26 Dec · Draft the write-up →
-- [ ] **51** · Sun 27 Dec · Finish the write-up (it could become a LinkedIn post) →
-- [ ] **52** · Mon 28 Dec · Look back: what worked, and what the next 52 days could be →
+- [ ] **36** · Sat 12 Dec · Programming assignment + labs (long) →
+- [ ] **37** · Sun 13 Dec · Module 4 open questions · preview Module 5 →
+## Module 5 · RAG Systems in Production (about 9 days)
+ 
+- [ ] **38** · Mon 14 Dec · Videos →
+- [ ] **39** · Tue 15 Dec · Videos →
+- [ ] **40** · Wed 16 Dec · Videos + readings →
+- [ ] **41** · Thu 17 Dec · Videos + notes →
+- [ ] **42** · Fri 18 Dec · Finish videos →
+- [ ] **43** · Sat 19 Dec · Labs (long) →
+- [ ] **44** · Sun 20 Dec · Module 5 open questions →
+- [ ] **45** · Mon 21 Dec · Graded quiz →
+- [ ] **46** · Tue 22 Dec · Programming assignment. Course done! →
+- [ ] **47** · Wed 23 Dec · Buffer: catch up on anything that ran over →
+## Holidays · Gamarello eval set (10 min a day, a phone is enough)
+ 
+- [ ] **48** · Thu 24 Dec · Write down 10 real user questions (from tickets, emails, the questions people always ask) →
+- [ ] **49** · Fri 25 Dec · 10 more →
+- [ ] **50** · Sat 26 Dec · For the first 10: the correct answer + which doc page it comes from →
+- [ ] **51** · Sun 27 Dec · The same for the rest. Mark each one R (needs retrieval) or G (general knowledge) →
+- [ ] **52** · Mon 28 Dec · Look back: what worked? Plan the January sprint: building the Gamarello RAG against this eval set →
