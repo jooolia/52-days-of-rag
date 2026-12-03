@@ -63,9 +63,9 @@ Module 2 took two weeks, and that's fine: the pace is what makes it stick. New p
 - [X] **22** · Sat 28 Nov · Videos + notes (long) →
 - [ ] **23** · Sun 29 Nov · Module 2 open questions: go over them with Claude →
 - [X] **24** · Mon 30 Nov · Videos →
-- [ ] **25** · Tue 1 Dec · Videos →
-- [ ] **26** · Wed 2 Dec · Videos + notes →
-- [ ] **27** · Thu 3 Dec · Finish videos →
+- [X] **25** · Tue 1 Dec · Videos →
+- [X] **26** · Wed 2 Dec · Videos + notes →
+- [X] **27** · Thu 3 Dec · Finish videos →
 - [ ] **28** · Fri 4 Dec · Graded quiz →
 - [ ] **29** · Sat 5 Dec · Programming assignment + labs (long) →
 - [ ] **30** · Sun 6 Dec · Module 3 open questions · retake the Module 1 practice quiz (spaced review) →
