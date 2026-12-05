@@ -2,13 +2,28 @@
 
 HNSW??
 
-ANN HNN
+KNN - k nearest neighbour search. Embedding vector of documents and prompts and find the distance between the prompt and documents. Number k can be chosen and returns this number of results. (Bad at scaling)
 
+ANN - approximate nearest neighbours - one algorithm is called navigable small world - need a proximity graph. Each document is a node and distance is edge and is calculated for all documents (so all vectors). Then you can traverse the proximity graph looking at the distance from the document to the vectorized prompt. Look at neighbours to see which one is closest. and then keep comparing. doens't alway find the closest one but usually gets very close.
+
+HNSW - hierachical navigable small world - have hiearchical proximity graph with many layers. So for example layer 1 contains all vectors, layer 2 all but 100 are removed and layer 3 all but 10. So searches can start in 3 and do the proximity searching and then traverse the layers. When it gets to each layer it is usually  in a good neighbourhood for finding the closest neighbour.
+
+Chunking - breaking longer text documents into smaller text chunks.
+
+can be set lengths, on certain characters or a mix. can also have an overlap between chunks. 
+
+semantinc chunking - not really clear how it works, but based on meaning...
+
+also large language model chunking -give instructions on how to do the chunking...
+
+or ask llm to add context to every chunk. 
 
 weaviate
 
 
 lab2 - estimated tokens as words times 1.3...
+
+be able to explain reranking- why with the same query provides better results, right now it is logical, but I cannot explain why.
 
 python notes
 
