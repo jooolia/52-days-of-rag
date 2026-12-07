@@ -21,6 +21,15 @@ or ask llm to add context to every chunk.
 weaviate
 
 
+Improving prompts - you can improve user queries with an LLM. or can use a named entity recognition model. Hypothetical document embeddings (HIDE)- generate the "perfect" answer and then look for documents that are similar to this hypothetical document. 
+
+bi-encoder - what we've seen so far, the documents and the prompt are encoded separately. 
+Cross-encoding - prompt is concatenated with the documents and then sends that to a specialized embedding model. then get a relevancy score which is kind of a match score between the prompt and the document. Gives good results, but scales terribly. 
+
+colBERT - generate a semantic vector for each token in the document when first embedding a document. then try to match each token in a prompt to the most similar token in a document. apparently quite scalable. 
+
+reranking - happens post-retrieval and typically a cross-encoder architechture. Or can send to an llm purpose built for this task. So the idea is that you overfetch documents and then the reranker helps pull the 5 to 10 most relevant ones. 
+
 lab2 - estimated tokens as words times 1.3...
 
 be able to explain reranking- why with the same query provides better results, right now it is logical, but I cannot explain why.
