@@ -66,13 +66,13 @@ Module 2 took two weeks, and that's fine: the pace is what makes it stick. New p
 - [X] **25** · Tue 1 Dec · Videos →
 - [X] **26** · Wed 2 Dec · Videos + notes →
 - [X] **27** · Thu 3 Dec · Finish videos →
-- [ ] **28** · Fri 4 Dec · Graded quiz →
+- [X] **28** · Fri 4 Dec · Graded quiz →
 - [ ] **29** · Sat 5 Dec · Programming assignment + labs (long) →
 - [ ] **30** · Sun 6 Dec · Module 3 open questions · retake the Module 1 practice quiz (spaced review) →
 ## Module 4 · LLMs and Text Generation (about 7 days, probably quicker for you)
  
-- [ ] **31** · Mon 7 Dec · Videos →
-- [ ] **32** · Tue 8 Dec · Videos →
+- [X] **31** · Mon 7 Dec · Videos →
+- [X] **32** · Tue 8 Dec · Videos →
 - [ ] **33** · Wed 9 Dec · Videos + notes →
 - [ ] **34** · Thu 10 Dec · Finish videos →
 - [ ] **35** · Fri 11 Dec · Graded quiz →
