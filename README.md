@@ -73,7 +73,7 @@ Module 2 took two weeks, and that's fine: the pace is what makes it stick. New p
  
 - [X] **31** · Mon 7 Dec · Videos →
 - [X] **32** · Tue 8 Dec · Videos →
-- [ ] **33** · Wed 9 Dec · Videos + notes →
+- [X] **33** · Wed 9 Dec · Videos + notes →
 - [ ] **34** · Thu 10 Dec · Finish videos →
 - [ ] **35** · Fri 11 Dec · Graded quiz →
 - [ ] **36** · Sat 12 Dec · Programming assignment + labs (long) →
