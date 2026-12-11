@@ -32,5 +32,21 @@ The there is a feed forward part where based on the token's original embedding, 
 
 choose probable tokens most often. 
 
+greedy decoding - telling the llm to  not make a random choice but actually pick the token with the highest probability, so llm is deterministic. but the downside is that the text will feel "predictable" or stilted. It can also get stuck producing the same sequence of words over and over again. 
+
+temperature - this changes the shape of an llm's probability distribution. the defautl temperature of 1 gives you the original distribution. Lower temperatrure gives a spikier distribution where only the most likely tokens are generated and have high probabilities. And with above 1 the distributions get flatter. temperature of 0 is greedy decoding. If temperature is too high it will just generate nonsense. 
+
+top k sampling - choose only among top k most likely tokens.
+
+top p sampling - choose only among those with a p greater than the value. for example 85%. this can be more dynamic than top k as there can be different numbers of tokens that meet the cut-off. 
+
+repetition penalty - decreases the probability score of words that have already appeared.
+
+logit biasing - increase or decrease the probability of specific tokens. for example biasing down profanity
+
+
+
+
+
 
 
