@@ -44,6 +44,8 @@ repetition penalty - decreases the probability score of words that have already 
 
 logit biasing - increase or decrease the probability of specific tokens. for example biasing down profanity
 
+f(**d) turns a dictionary d into key=value arguments. In a function definition, def f(**kwargs) collects extra arguments into a dictionary
+
 
 
 
