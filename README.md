@@ -81,9 +81,9 @@ Module 2 took two weeks, and that's fine: the pace is what makes it stick. New p
 ## Module 5 · RAG Systems in Production (about 9 days)
  
 - [X] **38** · Mon 14 Dec · Module 4 Videos + notes
-- [ ] **39** · Tue 15 Dec · Videos →
+- [X] **39** · Tue 15 Dec · Module 4 Videos + notesVideos →
 - [ ] **40** · Wed 16 Dec · Videos + readings →
-- [ ] **41** · Thu 17 Dec · Videos + notes →
+- [X] **41** · Thu 17 Dec · Module 4 Videos + notes Videos + notes →
 - [ ] **42** · Fri 18 Dec · Finish videos →
 - [ ] **43** · Sat 19 Dec · Labs (long) →
 - [ ] **44** · Sun 20 Dec · Module 5 open questions →
