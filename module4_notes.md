@@ -70,7 +70,22 @@ Can find some benchmarks in LLM arena.
   most are using OpenAI's messages format  which is in JSON. You have system messages, assistant, user and retrieved docs. There are special text tags that indicate the start and end of each message.
 
 System prompts tell the LLM how to behave and can be quite long. Can find examples on the internet (e.g. from Anthropic). 
-  
+
+- with a good prompt template you can go quite far.
+
+Advanced prompt engineering 
+- in-context learning - show the llm what a good answer looks like. Can even retrieve via rag or can be hard-coded. Many examples - "few-shot" learning and one is "one-shot" learning.
+- chain of thought - require llm to go step by step through its reasoning
+- can ask llm to do reasoning. Tokens can be "thinking" tokens and discarded for future answers and only shown at the end. many llms are now reasoning models right out of the box.
+- context pruning - keep only a fixed number of recent messaged in the prompt. ex. last five sent by user. Some approaches use a separate LLM to summarize older messages.
+
+Handling hallucinations
+- difficult as they often sound very plausible
+- self-consistency checking - model generates completions for the same prompt and check if factual information is consistent.
+- can require model to cite its sources (but careful as some may hallucinate sources)
+- ContextCite can generate tags for each sentece and note which document is the source
+- ALCE - can evaluate a generated response and how well it cites responses. It has pre-assembled knowledge bases and sample questions. 
+- 
 
 
 
